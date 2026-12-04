@@ -85,6 +85,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3794-reverse-string-prefix](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3794-reverse-string-prefix/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -257,6 +258,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3838-weighted-word-mapping](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3838-weighted-word-mapping/) | Easy |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3889-mirror-frequency-distance](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3889-mirror-frequency-distance/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Greedy
