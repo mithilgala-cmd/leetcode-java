@@ -1009,6 +1009,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [2786-visit-array-positions-to-maximize-score](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2786-visit-array-positions-to-maximize-score/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
+| [2925-maximum-score-after-applying-operations-on-a-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2925-maximum-score-after-applying-operations-on-a-tree/) | Medium |
 | [2999-count-the-number-of-powerful-integers](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
@@ -1522,6 +1523,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [2236-root-equals-sum-of-children](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2236-root-equals-sum-of-children/) | Easy |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [2331-evaluate-boolean-binary-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2331-evaluate-boolean-binary-tree/) | Easy |
+| [2925-maximum-score-after-applying-operations-on-a-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2925-maximum-score-after-applying-operations-on-a-tree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/3559-number-of-ways-to-assign-edge-weights-ii/) | Hard |
@@ -1563,6 +1565,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [2331-evaluate-boolean-binary-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2331-evaluate-boolean-binary-tree/) | Easy |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2685-count-the-number-of-complete-components/) | Medium |
+| [2925-maximum-score-after-applying-operations-on-a-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2925-maximum-score-after-applying-operations-on-a-tree/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3310-remove-methods-from-project/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3558-number-of-ways-to-assign-edge-weights-i/) | Medium |
@@ -2187,4 +2190,8 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## DP on Trees
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2925-maximum-score-after-applying-operations-on-a-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2925-maximum-score-after-applying-operations-on-a-tree/) | Medium |
 <!---LeetCode Topics End-->
