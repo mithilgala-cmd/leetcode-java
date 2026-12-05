@@ -595,6 +595,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [2763-sum-of-imbalance-numbers-of-all-subarrays](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/2763-sum-of-imbalance-numbers-of-all-subarrays/) | Hard |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2784-check-if-array-is-good/) | Easy |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2786-visit-array-positions-to-maximize-score/) | Medium |
 | [2789-largest-element-in-an-array-after-merge-operations](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2789-largest-element-in-an-array-after-merge-operations/) | Medium |
 | [2798-number-of-employees-who-met-the-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2812-find-the-safest-path-in-a-grid/) | Medium |
@@ -1005,6 +1006,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [2571-minimum-operations-to-reduce-an-integer-to-0](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2571-minimum-operations-to-reduce-an-integer-to-0/) | Medium |
 | [2707-extra-characters-in-a-string](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2707-extra-characters-in-a-string/) | Medium |
 | [2745-construct-the-longest-new-string](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2745-construct-the-longest-new-string/) | Medium |
+| [2786-visit-array-positions-to-maximize-score](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2786-visit-array-positions-to-maximize-score/) | Medium |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/2915-length-of-the-longest-subsequence-that-sums-to-target/) | Medium |
 | [2999-count-the-number-of-powerful-integers](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/2999-count-the-number-of-powerful-integers/) | Hard |
