@@ -86,6 +86,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3794-reverse-string-prefix](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3794-reverse-string-prefix/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
+| [3983-subsequence-after-one-replacement](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +265,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3884-first-matching-character-from-both-ends](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3889-mirror-frequency-distance](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3889-mirror-frequency-distance/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
+| [3983-subsequence-after-one-replacement](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
