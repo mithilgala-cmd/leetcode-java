@@ -1110,6 +1110,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [0492-construct-the-rectangle](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0492-construct-the-rectangle/) | Easy |
 | [0528-random-pick-with-weight](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0528-random-pick-with-weight/) | Medium |
 | [0628-maximum-product-of-three-numbers](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0679-24-game](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/0679-24-game/) | Hard |
 | [0810-chalkboard-xor-game](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/0810-chalkboard-xor-game/) | Hard |
 | [0836-rectangle-overlap](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0836-rectangle-overlap/) | Easy |
@@ -1603,6 +1604,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [0590-n-ary-tree-postorder-traversal](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0606-construct-string-from-binary-tree/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0797-all-paths-from-source-to-target/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -1730,6 +1732,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [0301-remove-invalid-parentheses](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/0301-remove-invalid-parentheses/) | Hard |
 | [0463-island-perimeter](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0463-island-perimeter/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0617-merge-two-binary-trees/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0797-all-paths-from-source-to-target](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0797-all-paths-from-source-to-target/) | Medium |
 | [0994-rotting-oranges](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/1096-brace-expansion-ii/) | Hard |
@@ -1934,6 +1937,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [0268-missing-number](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0268-missing-number/) | Easy |
 | [0338-counting-bits](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0338-counting-bits/) | Easy |
 | [0477-total-hamming-distance](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0477-total-hamming-distance/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/0672-bulb-switcher-ii/) | Medium |
 | [0693-binary-number-with-alternating-bits](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0693-binary-number-with-alternating-bits/) | Easy |
 | [0810-chalkboard-xor-game](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/0810-chalkboard-xor-game/) | Hard |
 | [0832-flipping-an-image](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/0832-flipping-an-image/) | Easy |
