@@ -269,6 +269,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3884-first-matching-character-from-both-ends/) | Easy |
 | [3889-mirror-frequency-distance](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3889-mirror-frequency-distance/) | Medium |
+| [3894-traffic-signal-color](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3983-subsequence-after-one-replacement/) | Medium |
 ## Greedy
@@ -1239,6 +1240,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3875-construct-uniform-parity-array-i](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3875-construct-uniform-parity-array-i/) | Easy |
 | [3876-construct-uniform-parity-array-ii](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3876-construct-uniform-parity-array-ii/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Hard/3886-sum-of-sortable-integers/) | Hard |
+| [3894-traffic-signal-color](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1519,6 +1521,7 @@ Consistent LeetCode solutions in Java with optimized approaches and DSA pattern 
 | [3842-toggle-light-bulbs](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3842-toggle-light-bulbs/) | Easy |
 | [3847-find-the-score-difference-in-a-game](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3847-find-the-score-difference-in-a-game/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Medium/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3894-traffic-signal-color](https://github.com/mithilgala-cmd/leetcode-java/tree/main/Java/Easy/3894-traffic-signal-color/) | Easy |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
